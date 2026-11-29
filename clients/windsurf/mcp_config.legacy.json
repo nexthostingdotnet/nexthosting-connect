@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nexthosting-connect": {
+      "serverUrl": "https://mcp.nexthosting.net/mcp"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "nexthosting-connect",
+  "displayName": "Nexthosting Connect",
+  "version": "1.0.0",
+  "description": "Manage your Nexthosting game servers, VPS, domains and web hosting with AI: status, restart, logs, files, backups, troubleshooting, tickets, invoices. Free for all customers.",
+  "author": {
+    "name": "Nexthosting",
+    "url": "https://nexthosting.net"
+  },
+  "homepage": "https://nexthosting.net/server-mit-ki-verwalten",
+  "repository": "https://github.com/nexthostingdotnet/nexthosting-connect",
+  "license": "MIT",
+  "keywords": [
+    "nexthosting",
+    "hosting",
+    "game-server",
+    "minecraft",
+    "vps",
+    "dns",
+    "mcp"
+  ]
+}

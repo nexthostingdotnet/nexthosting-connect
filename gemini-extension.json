@@ -1,0 +1,10 @@
+{
+  "name": "nexthosting-connect",
+  "version": "1.0.0",
+  "description": "Manage your Nexthosting game servers, VPS, domains and web hosting with AI: status, restart, logs, files, backups, troubleshooting, tickets, invoices. Free for all customers.",
+  "mcpServers": {
+    "nexthosting-connect": {
+      "httpUrl": "https://mcp.nexthosting.net/mcp"
+    }
+  }
+}

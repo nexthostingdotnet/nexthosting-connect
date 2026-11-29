@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.nexthosting/connect",
+  "title": "Nexthosting Connect",
+  "description": "Manage Nexthosting game servers, VPS, domains and hosting: status, logs, files, backups, fixes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nexthosting.net/server-mit-ki-verwalten",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nexthosting.net/mcp"
+    }
+  ]
+}

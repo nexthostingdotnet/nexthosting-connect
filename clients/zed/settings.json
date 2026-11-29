@@ -1,0 +1,7 @@
+{
+  "context_servers": {
+    "nexthosting-connect": {
+      "url": "https://mcp.nexthosting.net/mcp"
+    }
+  }
+}

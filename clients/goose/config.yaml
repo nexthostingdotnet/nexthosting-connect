@@ -1,0 +1,7 @@
+extensions:
+  nexthosting-connect:
+    name: Nexthosting Connect
+    type: streamable_http
+    uri: https://mcp.nexthosting.net/mcp
+    enabled: true
+    timeout: 300

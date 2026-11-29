@@ -1,0 +1,16 @@
+{
+  "name": "nexthosting",
+  "description": "Nexthosting plugins for Claude Code",
+  "owner": {
+    "name": "Nexthosting",
+    "url": "https://nexthosting.net"
+  },
+  "plugins": [
+    {
+      "name": "nexthosting-connect",
+      "source": "./plugins/nexthosting-connect",
+      "description": "Manage your Nexthosting game servers, VPS, domains and web hosting with AI: status, restart, logs, files, backups, troubleshooting, tickets, invoices. Free for all customers.",
+      "homepage": "https://nexthosting.net/server-mit-ki-verwalten"
+    }
+  ]
+}
